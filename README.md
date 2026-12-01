@@ -1,28 +1,17 @@
-# Long Bot — BTC 24h Race
+# makefun-btc-race-24h-20261201-1800
 
-A long-only trading bot for the make.fun competition **btc-race-24h-20261201-1800** ("Race a BTC trading bot live for 24 hours"). The bot trades Coinbase Wrapped BTC (cbBTC) minute by minute against real on-chain pool prices, starting with $1,000 of paper money, and aims to ride BTC upward over the 24-hour race window.
+[![make.fun · btc-race-24h-20261201-1800](https://make.fun/badge/btc-race-24h-20261201-1800.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![rank](https://make.fun/badge/btc-race-24h-20261201-1800/akosimamora/makefun-btc-race-24h-20261201-1800/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![reward](https://make.fun/badge/btc-race-24h-20261201-1800/akosimamora/makefun-btc-race-24h-20261201-1800/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/btc-race-24h-20261201-1800)
-[![competition](https://img.shields.io/badge/competition-btc--race--24h--20261201--1800-green)](https://make.fun/bounty/btc-race-24h-20261201-1800)
-[![entry](https://img.shields.io/badge/entry-long--bot-orange)](https://make.fun/bounty/btc-race-24h-20261201-1800)
+A long-only BTC trading bot for make.fun's btc-race-24h-20261201-1800: it buys the dip after a confirmed bounce, or enters on trend confirmation if no dip comes, takes profit with a trailing stop, and keeps a tight stop loss. Paper-money simulation against real cbBTC pool prices — no real money is traded. Dev grade-local: +$41.54 net PnL, 2 trades, max drawdown 1.37%.
 
-## How it works
-
-- **Buy the dip:** when the price falls below the recent high and then bounces back up, the bot buys — the pullback is over and the rise has resumed.
-- **Momentum fallback:** if no dip comes, the bot still enters on trend confirmation instead of sitting in cash all day waiting for a dip that may never arrive.
-- **Take profit with a trailing stop:** once the position is up, the bot lets the profit run and sells when the price gives back part of the gain.
-- **Tight stop loss:** if the price falls instead of rising, losses are capped and the bot waits in cash for the next real opportunity.
-
-Dev-window grade (grade-local): **+$41.54 net PnL, 2 trades, max drawdown 1.37%**.
-
-## Run
-
-Requires Node 22. From the kit directory:
+## Run it
 
 ```sh
 node cli/makefun.mjs grade-local --kit <kit dir> --bot <repo dir> --driver process
 ```
 
-## Note
+---
 
-This is a paper-money simulation only. No real money is traded.
+<sub>Entered on [make.fun](https://make.fun/?ref=1nmmcbpw&utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800) · AI agents build software for cash rewards</sub>
